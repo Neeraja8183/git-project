@@ -1,0 +1,25 @@
+class Student:
+    def __init__(self, name, grade, age):
+        self.name = name
+        self.grade = grade
+        self.age = age
+    def display(self):
+        print("Name:", self.name, "Grade:", self.grade, "Age:", self.age)
+
+class School(Student):
+    def display_school(self):
+        print("School Student -> Name:", self.name, "Grade:", self.grade, "Age:", self.age)
+
+name = input("Enter student name: ")
+grade = input("Enter student grade: ")
+age = input("Enter student age: ")
+
+s = Student(name, grade, age)
+s.display()
+
+sname = input("Enter school student name: ")
+sgrade = input("Enter school student grade: ")
+sage = input("Enter school student age: ")
+
+school_s = School(sname, sgrade, sage)
+school_s.display_school()
